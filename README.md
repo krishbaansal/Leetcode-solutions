@@ -127,6 +127,7 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/krishbaansal/Leetcode-solutions/tree/master/0009-palindrome-number) |
+| [0029-divide-two-integers](https://github.com/krishbaansal/Leetcode-solutions/tree/master/0029-divide-two-integers) |
 | [0066-plus-one](https://github.com/krishbaansal/Leetcode-solutions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/krishbaansal/Leetcode-solutions/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/krishbaansal/Leetcode-solutions/tree/master/0189-rotate-array) |
@@ -280,6 +281,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/krishbaansal/Leetcode-solutions/tree/master/0029-divide-two-integers) |
 | [0136-single-number](https://github.com/krishbaansal/Leetcode-solutions/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/krishbaansal/Leetcode-solutions/tree/master/0191-number-of-1-bits) |
 | [0287-find-the-duplicate-number](https://github.com/krishbaansal/Leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
