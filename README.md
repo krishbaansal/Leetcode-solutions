@@ -136,6 +136,7 @@
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/krishbaansal/Leetcode-solutions/tree/master/0668-kth-smallest-number-in-multiplication-table) |
 | [0973-k-closest-points-to-origin](https://github.com/krishbaansal/Leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/krishbaansal/Leetcode-solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/krishbaansal/Leetcode-solutions/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 ## Binary Search
 |  |
 | ------- |
